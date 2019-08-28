@@ -16,7 +16,7 @@
         songs: {
             1: {
                 id: 1,
-                title: "I'm Seeing Stars,
+                title: "I'm Seeing Stars",
                 albumName: "Five 5ides of Time" ,
                 artistId: 2,
                 playlistId: 3 
