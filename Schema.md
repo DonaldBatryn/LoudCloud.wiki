@@ -17,7 +17,7 @@
 | id             | integer  | primary,notNull |
 | title       | string   | required, unique in scope of artistId   |
 | albumName   | string   | required   |
-| artistId    | integer  | required   |
+| artistName    | string  | required   |
 | playlistId  | integer  | optional   |
 
 
