@@ -4,7 +4,7 @@
     (Main Components) <br>
     `<AudioPlayer>` <br>
 <br>
-`Main Component Routes` <br>
+*`Main Component Routes`* <br>
 <br>
 `/login` <br>
   -SessionForm <br>
