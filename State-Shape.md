@@ -6,11 +6,13 @@
         users: {
             1: {
                 id: 1,
-                username: "DonnieLove"
+                username: "DonnieLove",
+                image_url: http://image/donnie.com
             },
             2: {
                 id: 2,
                 username: "PollyZee"
+                image_url: http://image/polly.com
             }
         },
         songs: {
@@ -18,6 +20,7 @@
                 id: 1,
                 title: "I'm Seeing Stars",
                 albumName: "Five 5ides of Time" ,
+                song_url: song/myalbum/track3.com,
                 artistId: 2,
                 playlistId: 3 
             },
@@ -25,6 +28,7 @@
                 id: 2,
                 title: "Lo-Res",
                 albumName: "Five 5ides of Time",
+                song_url: song/myalbum/track4.com,
                 artistId: 2,
                 playlistId: 3 
             }
@@ -34,14 +38,16 @@
                 id: 1,
                 body: "this song rox!",
                 userId: 2,
-                songId: 1
+                songId: 1,
+                created_at: 12:00:00,
+                updated_at: 03:00:00  
             }
         },
         playlists: {
             1: {
                 id: 1,
                 title: "Summer Jamz",
-                userId: 1,
+                userId: 1
             }
         },
         follows: {
@@ -49,13 +55,22 @@
                 id: 1,
                 followeeId: 1,
                 followerId: 2
+               
             },
             1: {
                 id: 1,
                 followeeId: 2,
                 followerId: 1
+              
             }
-        }
+        },
+        playlist_songs: {
+            1: {
+                song_id: 1,
+                playlist_id: 1,
+                user_id: 1
+                }
+         }
     },
     ui: {
         modalOpen: true,
