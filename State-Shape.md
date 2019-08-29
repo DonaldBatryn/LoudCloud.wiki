@@ -21,16 +21,16 @@
                 title: "I'm Seeing Stars",
                 albumName: "Five 5ides of Time" ,
                 song_url: song/myalbum/track3.com,
-                artistId: 2,
-                playlistId: 3 
+                artist_id: 2,
+                playlist_id: 3 
             },
             1: {
                 id: 2,
                 title: "Lo-Res",
                 albumName: "Five 5ides of Time",
                 song_url: song/myalbum/track4.com,
-                artistId: 2,
-                playlistId: 3 
+                artist_id: 2,
+                playlist_id: 3 
             }
         },
         comments: {
