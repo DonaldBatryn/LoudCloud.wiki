@@ -1,8 +1,8 @@
-<Root> <br>
-  <App> <br>
-    <NavBar> <br>
+`<Root>` <br>
+  `<App>` <br>
+    `<NavBar>` <br>
     (Main Components) <br>
-    <AudioPlayer> <br>
+    `<AudioPlayer>` <br>
 <br>
 `Main Component Routes` <br>
 <br>
